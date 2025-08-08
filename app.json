@@ -1,0 +1,23 @@
+{
+  "name": "EDITH-MD Deployer",
+  "description": "Deploy EDITH-MD WhatsApp bots to Heroku with automated GitHub fork verification",
+  "logo": "https://i.ibb.co/8L2PmKPC/edith-md.jpg",
+  "keywords": ["EDITH-MD", "WhatsApp Bot", "Deployment", "Heroku", "Bandaheali"],
+  "success_url": "/",
+  "stack": "heroku-24",
+  "env": {
+    "DATABASE_URL": {
+      "description": "PostgreSQL database URL (Supabase/Neon)",
+      "required": true
+    },
+    "HEROKU_API_TOKEN": {
+      "description": "Heroku API token for deployment automation",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
